@@ -46,7 +46,7 @@ The credentials downloaded in the JSON file can be placed in a directory where t
 
 *UNDER NO CIRCUMSTANCES COMMIT THE JSON CREDENTIALS FILE TO GITHUB.*
 
-***Anyone how has access to this file has access to your google APIs and files.***
+*Anyone how has access to this file has access to your google APIs and files.*
 
 
 
