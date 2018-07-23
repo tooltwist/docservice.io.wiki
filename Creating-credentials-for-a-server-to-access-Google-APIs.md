@@ -2,7 +2,7 @@
 
 ## Create a new Project (if required)
 
-1. Go to [https://console.developers.google.com].
+1. Go to [[https://console.developers.google.com]].
 
 2. On the dashboard, clicking on the project dropdown.
 
