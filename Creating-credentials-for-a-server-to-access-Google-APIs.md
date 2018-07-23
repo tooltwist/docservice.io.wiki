@@ -15,6 +15,8 @@
     *  Google Sheets API  
     *  YouTube Data API v3   
 
+  See [here](https://developers.google.com/apis-explorer) for a list of services.
+
 ## Create Credentials (Service Account Key)
 
 1. On the credentials tab, press **Create credentials** and select **Service account key**.
