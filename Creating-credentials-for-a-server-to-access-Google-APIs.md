@@ -27,7 +27,7 @@
 
 1. Press the **Create** button, and a JSON file will be downloaded to your machine.
 
-    DO NOT LOSE THIS FILE.
+    DO NOT LOSE THIS FILE, AND KEEP IT PRIVATE.
 
 ## Get the Service Account email address
 
@@ -40,7 +40,11 @@
 
 By sharing documents with this email address they now become accessible to the Google API calls in your server.
 
-The credentials downloaded in the JSON file can be placed in a directory where they are accessible to the server code.
+The credentials downloaded in the JSON file can be placed in a directory where they are accessible to the server code, but beware - ***anyone how has access to this file has access to your google APIs and files***.
+
+# Warning
+
+*UNDER NO CIRCUMSTANCES COMMIT THE JSON CREDENTIALS FILE TO GITHUB.*
 
 
 
