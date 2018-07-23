@@ -40,11 +40,13 @@
 
 By sharing documents with this email address they now become accessible to the Google API calls in your server.
 
-The credentials downloaded in the JSON file can be placed in a directory where they are accessible to the server code, but beware - ***anyone how has access to this file has access to your google APIs and files***.
+The credentials downloaded in the JSON file can be placed in a directory where they are accessible to the server code.
 
 # Warning
 
 *UNDER NO CIRCUMSTANCES COMMIT THE JSON CREDENTIALS FILE TO GITHUB.*
+
+***Anyone how has access to this file has access to your google APIs and files.***
 
 
 
